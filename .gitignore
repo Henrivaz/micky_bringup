@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# ROS 2 / colcon artifacts (if generated inside this package)
+build/
+install/
+log/
+
+# Editor
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
